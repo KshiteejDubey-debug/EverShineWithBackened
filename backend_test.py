@@ -10,8 +10,8 @@ import os
 import time
 from datetime import datetime
 
-# Get base URL from environment
-BASE_URL = "https://avershine-products.preview.emergentagent.com/api"
+# Get base URL from environment - using localhost for testing
+BASE_URL = "http://localhost:3000/api"
 
 class AvershineTester:
     def __init__(self):
