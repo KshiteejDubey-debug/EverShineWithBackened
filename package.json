@@ -1,5 +1,5 @@
 {
-    "name": "nextjs-mongo-template",
+    "name": "avershine-ecommerce",
     "version": "0.1.0",
     "private": true,
     "scripts": {
@@ -61,7 +61,10 @@
         "tailwindcss-animate": "^1.0.7",
         "uuid": "^9.0.1",
         "vaul": "^1.1.2",
-        "zod": "^3.25.67"
+        "zod": "^3.25.67",
+        "razorpay": "^2.9.4",
+        "bcryptjs": "^2.4.3",
+        "jsonwebtoken": "^9.0.2"
     },
     "devDependencies": {
         "autoprefixer": "^10.4.19",
